@@ -41,6 +41,10 @@ img{display:block;max-width:100%}
 .mega h1,.mega h2{margin:0;font-weight:900;letter-spacing:-.065em;line-height:.85;font-size:clamp(76px,21vw,300px);color:var(--ink)}
 .sig{position:absolute;left:50%;top:50%;transform:translate(-50%,-58%) rotate(-6deg);
   font:400 clamp(44px,10vw,138px)/1 "Mrs Saint Delafield",cursive;color:var(--red);white-space:nowrap;pointer-events:none}
+.sig{text-shadow:
+  2px 0 0 var(--bg),-2px 0 0 var(--bg),0 2px 0 var(--bg),0 -2px 0 var(--bg),
+  2px 2px 0 var(--bg),-2px -2px 0 var(--bg),2px -2px 0 var(--bg),-2px 2px 0 var(--bg),
+  3px 0 0 var(--bg),-3px 0 0 var(--bg),0 3px 0 var(--bg),0 -3px 0 var(--bg)}
 .sig{animation:ink 1.4s .3s ease-out both}
 @keyframes ink{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 @media (prefers-reduced-motion:reduce){.sig{animation:none}}
